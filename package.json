@@ -6,6 +6,7 @@
     "@expo-google-fonts/inter": "^0.4.2",
     "@morrowdigital/watermelondb-expo-plugin": "^2.3.3",
     "@nozbe/watermelondb": "^0.28.0",
+    "@nozbe/with-observables": "^1.6.0",
     "axios": "^1.17.0",
     "expo": "~56.0.9",
     "expo-blur": "^56.0.3",
@@ -19,6 +20,9 @@
   },
   "devDependencies": {
     "@babel/plugin-proposal-decorators": "^7.29.7",
+    "@babel/plugin-transform-class-properties": "^7.29.7",
+    "@babel/plugin-transform-private-methods": "^7.29.7",
+    "@babel/plugin-transform-private-property-in-object": "^7.29.7",
     "@types/react": "~19.2.2",
     "typescript": "~6.0.3"
   },

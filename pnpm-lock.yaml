@@ -17,6 +17,9 @@ importers:
       '@nozbe/watermelondb':
         specifier: ^0.28.0
         version: 0.28.0
+      '@nozbe/with-observables':
+        specifier: ^1.6.0
+        version: 1.6.0(@types/react@19.2.17)(react@19.2.3)
       axios:
         specifier: ^1.17.0
         version: 1.17.0
@@ -49,6 +52,15 @@ importers:
         version: 0.85.3(@babel/core@7.29.7)(@types/react@19.2.17)(react@19.2.3)
     devDependencies:
       '@babel/plugin-proposal-decorators':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7)
+      '@babel/plugin-transform-class-properties':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7)
+      '@babel/plugin-transform-private-methods':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7)
+      '@babel/plugin-transform-private-property-in-object':
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7)
       '@types/react':
@@ -646,6 +658,18 @@ packages:
   '@nozbe/watermelondb@0.28.0':
     resolution: {integrity: sha512-40ttcqPOLCTGnbfCQAXSEo8J4KlH/QQhwTfTb9E21CyX/driMEZueiJSI2rSkHICZrI2vnu52aRubNbI3UAzQQ==}
     engines: {node: '>=18'}
+
+  '@nozbe/with-observables@1.6.0':
+    resolution: {integrity: sha512-X/qGRBrmXLBVP3pqGQKD461UNx4sKfNoKWe4dlM/Gvtd12BOmv+nYOxw8PXiUr28yXxVYi03LpwDBd+JFo1Adg==}
+    peerDependencies:
+      '@types/hoist-non-react-statics': ^3.3.1
+      '@types/react': ^16||^17||^18
+      react: ^16||^17||^18
+    peerDependenciesMeta:
+      '@types/hoist-non-react-statics':
+        optional: true
+      '@types/react':
+        optional: true
 
   '@react-native/assets-registry@0.85.3':
     resolution: {integrity: sha512-u9ZiYP23vA2IFtdFQFmetzSmk6SM0xgKIoiOsr1hXNHjHaLhOm+/Ph1ud57wX6+Dbwdzx8coJgnzSKL3W21PCg==}
@@ -3128,6 +3152,13 @@ snapshots:
       lokijs: '@nozbe/lokijs@1.5.12-wmelon6'
       rxjs: 7.8.2
       sql-escape-string: 1.1.0
+
+  '@nozbe/with-observables@1.6.0(@types/react@19.2.17)(react@19.2.3)':
+    dependencies:
+      hoist-non-react-statics: 3.3.2
+      react: 19.2.3
+    optionalDependencies:
+      '@types/react': 19.2.17
 
   '@react-native/assets-registry@0.85.3': {}
 
